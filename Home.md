@@ -1,1 +1,3 @@
 Welcome to the textmining wiki!
+
+[2017_09_07](https://github.com/Backlu/textmining/wiki/2017_09_07-Meeting-Summary)
