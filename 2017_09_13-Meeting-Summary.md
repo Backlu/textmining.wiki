@@ -12,5 +12,7 @@
   - 人工判斷的Key word是否有NLP的特徵(TF, TFIDF, word2vec, LDA, k-means...)
   - Domain的關鍵字附近是不是有其他新的關鍵字?
   - 說話結構的關鍵字附近是不是有這場會議的關鍵字
+
+
 ```
 
