@@ -1,15 +1,18 @@
 ```
+predefined的重點提示字: Ida看完整篇簡總會議記錄後訂出來的三類key words
+Domain關鍵字: 用NLP的方法extract的key words
+
 1. jieba有沒有斷錯的？
-  - 特別是predefined的關鍵字
+  - 特別是predefined的重點提示字
 
 2. TF-IDF
-  - 每一個 predefined 關鍵字的TF, IDF, TFIDF, 排名, 
-  - TFIDF找出來的前N個關鍵字
+  - 每一個 predefined的重點提示字的TF, IDF, TFIDF, 排名, 
+  - TFIDF找出來的前N個Domain關鍵字
   - 用TF, IDF 畫scatter plot
 
 3. word2vec
-  - predefined 關鍵字相似的字, & 關聯性
-  - TFIDF關鍵字相似的字, & 關聯性
+  - predefined的重點提示字相似的字, & 關聯性
+  - Domain關鍵字相似的字, & 關聯性
 
 4. k-means
   - 分群後是否有意義
